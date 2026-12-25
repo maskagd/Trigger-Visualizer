@@ -1,3 +1,8 @@
+# <cg>v3.0.0-beta.7</c>
+## 2.2091 
+- updated to 2.2091
+- No changes in this update, as a major update is coming soon. (I wanted to finish it in time for 2.2091, but unfortunately, I didn't make it 😭)
+
 # <cg>v3.0.0-beta.6</c>
 ## One more bug fix
 - Fixed a bug where the select color popup wouldn't close
