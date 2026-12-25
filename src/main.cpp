@@ -151,7 +151,8 @@ class $modify(ShowDynamic, EditorUI) {
         applyDynamicToObjects(this->getSelectedObjects());
     }
 
-    CCArray* pasteObjects(gd::string str, bool withColor, bool noUndo) {
+    // gd:: goodbye
+    CCArray* pasteObjects(std::string str, bool withColor, bool noUndo) {
         auto objects = EditorUI::pasteObjects(str, withColor, noUndo);
         applyLevelObjectAppearances(objects);
         return objects;
